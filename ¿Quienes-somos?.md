@@ -1,2 +1,2 @@
 # TogetherDevs → Desarrollando: PlayTogether
-![Agregar un subtítulo](https://github.com/ICM2410/PlayTogether/assets/78231207/681f3b21-d7f6-4268-9d10-d2914a575432)
+![TogetherDevs](https://github.com/ICM2410/PlayTogether/assets/78231207/54b85647-12b9-46ca-a2b0-db72354d0def)
