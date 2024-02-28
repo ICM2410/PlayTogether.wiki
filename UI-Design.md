@@ -35,4 +35,6 @@ Echa un vistazo a _PlayTogether_ en acción:
 ![image](https://github.com/ICM2410/PlayTogether/assets/107778259/a634c396-f37e-4754-a29f-531cc7a12c76)
 ![image](https://github.com/ICM2410/PlayTogether/assets/107778259/55a8f637-3490-4777-9abd-ee1cd0f88dc3)
 ![image](https://github.com/ICM2410/PlayTogether/assets/107778259/0a12a5c1-52c5-43ff-ae3d-c9a22c627bf8)
+![image](https://github.com/ICM2410/PlayTogether/assets/107778259/e71fef2e-b5ca-4464-b5e8-d751a0185863)
+
 
