@@ -27,11 +27,3 @@ Para comenzar a usar PlayTogether, sigue estos sencillos pasos:
 1. **Descarga la Aplicación**: Disponible en [Google Play Store/Apple App Store].
 2. **Crea tu Perfil**: Regístrate y personaliza tu perfil con tus deportes de interés.
 3. **Explora y Conecta**: Comienza a explorar canchas y conecta con la comunidad deportiva cerca de ti.
-
-## Contribuir
-
-¿Interesado en contribuir a PlayTogether? ¡Nos encantaría contar con tu apoyo! Ya sea reportando bugs, solicitando nuevas características, o contribuyendo con código, tu ayuda es bienvenida. Consulta nuestra guía de contribución para más detalles.
-
-## Soporte
-
-Si tienes preguntas o necesitas ayuda, por favor consulta nuestras FAQs o contacta a nuestro equipo de soporte a través de [método de contacto].
