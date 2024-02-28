@@ -1,3 +1,4 @@
 # TogetherDevs → Desarrollando: PlayTogether
 
-![TogetherDevs](https://github.com/ICM2410/PlayTogether/assets/107778259/7a9da217-6164-42d8-afe4-0497ab1e5733)
+
+![TogetherDevs](https://github.com/ICM2410/PlayTogether/assets/107778259/6fc38e30-5ef6-464a-a856-50587ef98a44)
