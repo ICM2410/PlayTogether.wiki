@@ -55,4 +55,4 @@ A continuación, se presentan las historias de usuario que han servido como pila
 # Diagrama de Clases 📊
 
 El siguiente diagrama de clases ofrece una visión detallada de la arquitectura de backend de _PlayTogether_.
-![model-diagram](https://github.com/ICM2410/PlayTogether/assets/107778259/f1698a00-9743-422f-975a-38dc66d121a7)
+![image](https://github.com/ICM2410/PlayTogether/assets/107778259/f75bf835-ba73-4587-b475-86e36175631d)
