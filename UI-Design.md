@@ -29,3 +29,10 @@ Explora las funcionalidades que hacen de _PlayTogether_ una aplicación única p
 # Screenshots 📸
 
 Echa un vistazo a _PlayTogether_ en acción:
+
+![image](https://github.com/ICM2410/PlayTogether/assets/107778259/33dbaaa0-8744-4d44-a86c-269ed6005ea7)
+![image](https://github.com/ICM2410/PlayTogether/assets/107778259/3feef81b-1a02-4ff9-b434-7ceeeee41b81)
+![image](https://github.com/ICM2410/PlayTogether/assets/107778259/a634c396-f37e-4754-a29f-531cc7a12c76)
+![image](https://github.com/ICM2410/PlayTogether/assets/107778259/55a8f637-3490-4777-9abd-ee1cd0f88dc3)
+![image](https://github.com/ICM2410/PlayTogether/assets/107778259/0a12a5c1-52c5-43ff-ae3d-c9a22c627bf8)
+
